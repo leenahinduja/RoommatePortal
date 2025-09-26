@@ -1,0 +1,17 @@
+.room-3d-container {
+  height: 24rem; /* h-96 */
+  width: 100%; /* w-full */
+  border-radius: 0.5rem; /* rounded-lg */
+  overflow: hidden;
+  background-color: #f3f4f6; /* bg-gray-100 */
+}
+
+.sketchfab-wrapper {
+  height: 100%;
+  width: 100%;
+}
+
+.sketchfab-wrapper iframe {
+  height: 100%;
+  width: 100%;
+}

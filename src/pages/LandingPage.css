@@ -1,0 +1,157 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar .logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.navbar nav a:hover {
+  color: #2563eb;
+}
+
+.auth .btn {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+.btn.primary:hover {
+  background: #1d4ed8;
+}
+
+.btn.white {
+  background: white;
+  color: #2563eb;
+  border: none;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background: #f9f9f9;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.hero-img {
+  border-radius: 10px;
+}
+
+/* Features */
+.features {
+  padding: 60px 40px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.feature img {
+  width: 200px;
+  margin-right: 20px;
+}
+
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  width: 250px;
+  padding: 20px;
+  margin: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* CTA */
+.cta {
+  padding: 60px 20px;
+  background: #2563eb;
+  color: white;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+.footer-left h3 {
+  color: #2563eb;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+a {
+  text-decoration: none;  /* underline hata de */
+  color: inherit;         /* text ka color parent se lega */
+}
+
+a:hover {
+  text-decoration: none; /* agar hover pe underline chahiye toh */
+  color: #007bff;  /* ya apna custom hover color */
+}

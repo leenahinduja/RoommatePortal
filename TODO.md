@@ -1,0 +1,3 @@
+- [x] Update src/App.js to change SurveyPage route to "/survey"
+- [x] Update src/pages/SurveyPage.jsx to fix import paths: Modal to "../component/Modal" and CSS to "./survey.css"
+- [x] Run the app to verify fixes and check for additional errors
